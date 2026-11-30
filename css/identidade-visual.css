@@ -1,0 +1,147 @@
+/* ==========================================================================
+   IDENTIDADE VISUAL — Ryan Vieira | Psicologia
+   --------------------------------------------------------------------------
+   Este arquivo concentra tudo o que define a marca: fontes, paleta,
+   tipografia, raios, sombras, linhas e espaçamentos-base.
+   As demais folhas de estilo (style.css e responsive.css) apenas CONSOMEM
+   estas variáveis. Para mudar a identidade, altere principalmente este arquivo.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Fontes auto-hospedadas (sem requisições a terceiros)
+   Cormorant Garamond e DM Sans — SIL Open Font License (ver assets/fonts/)
+   -------------------------------------------------------------------------- */
+@font-face {
+    font-family: 'Cormorant Garamond';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../assets/fonts/cormorant-garamond-latin-400-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Cormorant Garamond';
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../assets/fonts/cormorant-garamond-latin-400-italic.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Cormorant Garamond';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('../assets/fonts/cormorant-garamond-latin-500-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Cormorant Garamond';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('../assets/fonts/cormorant-garamond-latin-600-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../assets/fonts/dm-sans-latin-400-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('../assets/fonts/dm-sans-latin-500-normal.woff2') format('woff2');
+}
+
+/* --------------------------------------------------------------------------
+   2. Tokens da marca
+   -------------------------------------------------------------------------- */
+:root {
+    /* Paleta principal */
+    --color-primary: #263D36;          /* verde profundo — ancoragem */
+    --color-primary-deep: #1C2E29;     /* verde mais escuro — hover / rodapé */
+    --color-primary-soft: #A5AA91;     /* verde-sálvia — detalhes */
+    --color-sage-light: #D5D8C8;       /* sálvia clara — superfícies de apoio */
+
+    --color-background: #F7F4ED;       /* off-white — fundo predominante */
+    --color-sand: #E7DFD2;             /* areia — seções alternadas */
+    --color-sand-light: #EFE9DF;
+
+    --color-accent: #98765E;           /* terracota — acentos decorativos */
+    --color-accent-strong: #7F5F49;    /* terracota legível para textos pequenos */
+
+    --color-text: #403630;             /* grafite quente */
+    --color-text-muted: #6B5F55;       /* texto secundário (contraste AA) */
+    --color-text-on-dark: #F7F4ED;
+    --color-text-on-dark-muted: #C9CCBC;
+
+    --color-border: #D9D0C3;
+    --color-border-strong: #BFB3A3;
+    --color-surface: #FFFFFF;
+
+    --color-focus: #98765E;
+
+    /* Transparências derivadas da paleta */
+    --color-header-bg: rgba(247, 244, 237, 0.94);
+    --color-header-bg-translucent: rgba(247, 244, 237, 0.82);
+    --color-line-on-dark: rgba(247, 244, 237, 0.28);
+    --color-line-on-dark-soft: rgba(247, 244, 237, 0.15);
+
+    /* Tipografia */
+    --font-heading: 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif;
+    --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+    --fs-xs: 0.75rem;
+    --fs-sm: 0.875rem;
+    --fs-base: 1.0625rem;
+    --fs-md: clamp(1.125rem, 1.05rem + 0.35vw, 1.3rem);
+    --fs-lg: clamp(1.4rem, 1.2rem + 0.9vw, 1.85rem);
+    --fs-xl: clamp(2rem, 1.55rem + 2vw, 3.1rem);
+    --fs-2xl: clamp(2.6rem, 1.8rem + 3.6vw, 4.6rem);
+    --fs-display: clamp(3.4rem, 2rem + 6.4vw, 7.2rem);
+
+    --lh-tight: 1.05;
+    --lh-heading: 1.15;
+    --lh-body: 1.7;
+
+    --tracking-label: 0.22em;
+    --tracking-wide: 0.08em;
+
+    /* Raios */
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 28px;
+    --radius-arch: 999px 999px var(--radius-md) var(--radius-md);
+    --radius-pill: 999px;
+
+    /* Sombras e linhas */
+    --shadow-soft: 0 10px 35px rgba(38, 61, 54, 0.06);
+    --shadow-raised: 0 18px 50px rgba(38, 61, 54, 0.10);
+    --line-thin: 1px solid var(--color-border);
+    --line-accent: 1px solid var(--color-accent);
+
+    /* Espaçamentos */
+    --space-2xs: 0.25rem;
+    --space-xs: 0.5rem;
+    --space-sm: 0.875rem;
+    --space-md: 1.5rem;
+    --space-lg: 2.5rem;
+    --space-xl: clamp(3rem, 2rem + 4vw, 5.5rem);
+    --space-section: clamp(4.5rem, 3rem + 6vw, 9rem);
+
+    /* Layout */
+    --container-width: 1180px;
+    --container-narrow: 760px;
+    --gutter: clamp(1.25rem, 0.8rem + 2.4vw, 2.5rem);
+    --header-height: 72px;
+
+    /* Movimento */
+    --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+    --duration: 260ms;
+}
